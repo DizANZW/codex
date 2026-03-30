@@ -52,6 +52,11 @@ You can also use Codex with an API key, but this requires [additional setup](htt
 
 ## Docs
 
+- **Repository layout**
+  - `codex-rs/`: the current Rust implementation of Codex CLI
+  - `codex-cli/`: the legacy TypeScript implementation
+  - `sdk/`: TypeScript and Python SDKs for integrating Codex into apps
+
 - [**Codex Documentation**](https://developers.openai.com/codex)
 - [**Contributing**](./docs/contributing.md)
 - [**Installing & building**](./docs/install.md)
